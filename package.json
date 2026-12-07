@@ -1,6 +1,6 @@
 {
   "name": "hollo-stream-proxy",
-  "version": "0.13.9",
+  "version": "0.13.10",
   "description": "Hollo WebSocket Streaming + WebPush proxy (Mastodon API compat)",
   "main": "index.js",
   "type": "module",
@@ -9,10 +9,10 @@
     "dev": "node --watch index.js"
   },
   "dependencies": {
-      "web-push": "^3.6.7",
-      "ws": "^8.21.3"
-    },
-    "engines": {
-      "node": ">=24.0.0"
-    }
+    "web-push": "^3.6.7",
+    "ws": "^8.23.1"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
 }
